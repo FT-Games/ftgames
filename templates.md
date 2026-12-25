@@ -92,6 +92,11 @@ These are injected into new game imports for accessibility and user experience. 
   });
 </script>
 ```
+### Saved Favourites Button (Paste just before `</body>`)
+This shared script adds the ⭐️ favourites button, dropdown, and switch-game confirmation to every game page.
+```
+<script src="/game-favourites.js"></script>
+```
 ## Instructions Page Code
 This is a template for an instructions page. You need this for every game.
 ```
